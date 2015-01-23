@@ -10,4 +10,4 @@ Mise à jour du code (entraine arrêt et redémarrage de l'API) | ``` /scripts/u
 Démarrage/Redémarrage API | ```/scripts/start_api.sh```
 Arrêt API | ```/scripts/stop_api.sh```
 Console Constellation | ```screen -R constellation```
-Logs Play! | ```tail -f /tmp/play_run.log```
+Logs Play! | ```/scripts/play_logs.sh```
