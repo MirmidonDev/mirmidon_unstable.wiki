@@ -11,3 +11,6 @@ Démarrage/Redémarrage API | ```/scripts/start_api.sh```
 Arrêt API | ```/scripts/stop_api.sh```
 Console Constellation | ```screen -R constellation```
 Logs Play! | ```/scripts/play_logs.sh```
+
+-----------
+FTP : Les passives ports vont de 2300 à 2399
