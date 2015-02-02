@@ -13,7 +13,9 @@ Console Constellation | ```screen -R constellation```
 Logs Play! | ```/scripts/play_logs.sh```
 
 -----------
+
 FTP : Les passives ports vont de 2300 à 2399
+
 -----------
 DEV : Tout répertoire vide commité sur le git devra impérativement comporter un fichier **.gitkeep** afin qu'il soit recrée sur l'environnement de travail.
 GIT ne permet pas de commiter/pousser des répertoires vides (ils ne sont pas recréer lors d'un archive ou clone).
