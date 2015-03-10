@@ -5,14 +5,9 @@ Sur cette page, éditez et ajoutez toutes les limitations/hacks et éléments a 
 
 * Les notifications websocket ne sont pas toutes dirigées vers l'utilisateur qui en est la cible, elles sont diffusées à tous les users.
 
-***
 
 # GUI
 
-
-
-
-***
 
 
 # Technique (plate-forme)
@@ -21,5 +16,4 @@ Sur cette page, éditez et ajoutez toutes les limitations/hacks et éléments a 
 * Le redéploiement du constellation fourni par Fabien se fait à la main dans /home/mirmidon/.constellation
 
 
-***
 # Autres
