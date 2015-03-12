@@ -25,6 +25,10 @@ Sur cette page, éditez et ajoutez toutes les limitations/hacks et éléments a 
 
 * Il n'y a pas de rafraichissement automatique (gros chantier).
 
+* Lors de la création d'une configuration, rajouter les informations du modèle en haut du formulaire.
+
+* Lorsque l'on crée une configuration afficher une page explicative de tous les modèles disponnibles.
+
 # Technique (plate-forme)
 
 * La méthode de redéploiement des bases de données est à revoir car non adaptée (restauration de dumps bruts = problèmes avec le géoserveur/postgis).
