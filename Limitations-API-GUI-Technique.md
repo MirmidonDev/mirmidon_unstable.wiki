@@ -27,7 +27,9 @@ Sur cette page, éditez et ajoutez toutes les limitations/hacks et éléments a 
 
 * Lors de la création d'une configuration, rajouter les informations du modèle en haut du formulaire.
 
-* Lorsque l'on crée une configuration afficher une page explicative de tous les modèles disponnibles.
+* Lorsque l'on crée une configuration afficher une page explicative de tous les modèles disponibles.
+
+* Revoir les icônes des différents Modes dans l'aggregator
 
 # Technique (plate-forme)
 
