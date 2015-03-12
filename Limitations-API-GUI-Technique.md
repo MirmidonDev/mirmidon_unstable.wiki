@@ -21,6 +21,8 @@ Sur cette page, éditez et ajoutez toutes les limitations/hacks et éléments a 
 
 * Pas de possibilité de récupérer les informations détaillées d'une aggregation en particulier
 
+* Caractères spéciaux dans une configuration fait planter la commande (vérifier pour les agrégations)
+
 # GUI
 
 * Il n'y a pas de rafraichissement automatique (gros chantier).
